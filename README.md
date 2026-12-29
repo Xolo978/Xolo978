@@ -1,57 +1,52 @@
-<![CDATA[<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,6&height=200&section=header&text=Backend%20Architect%20|%20Tech%20Innovator&fontSize=40&fontAlignY=35&animation=fadeIn" />
+README
+
+<div align="center">
+
+Hey, I'm Xolo
+
+Computer Science student · Systems Programming · Backend Infrastructure
+
+Building and learning how reliable software works beneath the application layer.
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&height=50&lines=Systems+Programming+%26+Networking;Distributed+Systems+%26+Cloud+Infrastructure;Rust+%7C+Java+%7C+C%2B%2B" alt="Systems programming, networking, and distributed systems" />
+
+</div>
+
+What I'm working on
+
+- Systems programming: Exploring Rust, operating systems, concurrency, and networking.
+- Distributed systems: Building backend services with Java, PostgreSQL, Redis Streams, and Docker.
+- Performance engineering: Measuring memory usage, latency, and resource consumption rather than guessing.
+
+Tools & technologies
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=java,rust,cpp,python,docker,redis,postgres,linux,git,github&perline=5" alt="Java, Rust, C++, Python, Docker, Redis, PostgreSQL, Linux, Git and GitHub" />
+</div>
+
+Projects
+
+Project	Focus
+TaskForge	Java microservices, Redis Streams, PostgreSQL, background job processing
+Leave Management Backend	Spring backend, authentication, transactions and concurrency control
+
+GitHub activity
+
+<div align="center">
+  <img src="https://github-stats-extended.vercel.app/api?username=Xolo978&show_icons=true&theme=radical&hide_border=true" alt="GitHub stats" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Xolo978&layout=compact&theme=radical&hide_border=true&hide=html,css" alt="Most-used languages on public GitHub repositories" />
+</div>
+
+<sub>These cards are served by a third party and can occasionally be unavailable. Language percentages describe repository code, not overall proficiency.</sub>
+
+Find me online
+
+<div align="center">
+  <a href="https://github.com/Xolo978"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/prithvi-raj-banik-451a62319/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://devfolio.co/@Xolo_"><img src="https://img.shields.io/badge/Devfolio-3770FF?style=for-the-badge" alt="Devfolio" /></a>
 </div>
 
 <div align="center">
-<h2>🚀 Crafting the Future, One Backend System at a Time 🌐</h2>
-<p>
-  <a href="https://github.com/Xolo978">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=1E90FF&center=true&width=600&lines=MERN+Stack+Developer;Backend+Systems+Architect;Performance+Optimization+Enthusiast&animation=wave" alt="Typing SVG" />
-  </a>
-</p>
-</div>
-
-<div align="center">
-<h3>🔬 Tech Arsenal</h3>
-<p style="margin-top:30px">
-  <img src="https://skillicons.dev/icons?i=typescript,python,cpp,nodejs,svelte,react,docker,redis,mongodb,ubuntu&perline=5" />
-</p>
-</div>
-
-<div align="center" style="margin-top: 60px;">
-<h3>🌐 Digital Footprints</h3>
-<p style="margin-top:30px">
-  <a href="https://github.com/Xolo978" style="margin-top:30px"><img src="https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/prithvi-raj-banik-451a62319/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://devfolio.co/@Xolo_"><img src="https://img.shields.io/badge/Portfolio-FF4500?style=for-the-badge&logo=firefox&logoColor=white" /></a>
-</p>
-</div>
-
-<div align="center" style="margin-top: 60px;">
-<h3>📊 Code Chronicles</h3>
-<p style="margin-top:30px">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Xolo978&layout=compact&theme=radical&hide=css,html" alt="Top Languages" />
-</p>
-<p style="margin-top:60px">
-  <img src="https://github-readme-stats.vercel.app/api?username=Xolo978&show_icons=true&theme=radical&count_private=true&include_all_commits=true&animation=zoom-in" alt="GitHub Stats" />
-</p>
-</div>
-
-<div align="center" style="margin-top: 40px;">
-<h3>🏆 Achievement Constellation</h3>
-<p>
-  <img src="https://github-profile-trophy.vercel.app/?username=Xolo978&theme=radical&margin-w=15&margin-h=15&animation=slide-in" alt="GitHub Trophies" />
-</p>
-</div>
-
-
-<div align="center" style="margin-top: 40px;">
-<h3>✨ Empowering Innovation Through Backend Mastery</h3>
-<p>
-  <img src="https://komarev.com/ghpvc/?username=Xolo978&color=blueviolet&style=flat-square" alt="Profile Views" />
-</p>
-</div>
-
-<div align="center" style="margin-top: 40px;">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,6&height=100&section=footer" />
-</div>
+  <img src="https://komarev.com/ghpvc/?username=Xolo978&color=blueviolet&style=flat-square" alt="Profile views" />
+</div>****
