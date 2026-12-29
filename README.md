@@ -21,8 +21,8 @@
 
 ### Competitive Programming
 
-<a href="https://leetcode.com/u/Xolo_12/"><img src="assets/leetcode.svg" width="48%" alt="LeetCode contest rating" /></a>
-<a href="https://atcoder.jp/users/Xolo"><img src="assets/atcoder.svg" width="48%" alt="AtCoder algorithm rating" /></a>
+<a href="https://leetcode.com/u/Xolo_12/"><img src="assets/leetcode.svg?v=2" width="48%" alt="LeetCode contest rating" /></a>
+<a href="https://atcoder.jp/users/Xolo"><img src="assets/atcoder.svg?v=2" width="48%" alt="AtCoder algorithm rating" /></a>
 
 ### Connect
 
